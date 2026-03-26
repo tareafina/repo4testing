@@ -1,0 +1,29 @@
+{
+  "name": "repo4testing",
+  "version": "1.0.0",
+  "description": "Sample app for DevOps pipeline integration testing",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "jest --coverage"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tareafina/repo4testing.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/tareafina/repo4testing/issues"
+  },
+  "homepage": "https://github.com/tareafina/repo4testing#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "jest": "^30.3.0",
+    "supertest": "^7.2.2"
+  }
+}
